@@ -93,7 +93,7 @@ $ docker compose stop
 
 The main configuration file in the application is the compose file, `docker-compose.yml`. **Please have a look at the [compose file specification](https://docs.docker.com/compose/compose-file/) for details.** Here's what it may look like:
 
-```
+```yaml
 version: '2'
 services:
   erddap:
