@@ -7,13 +7,15 @@ in the `/data/layers` directory. `GenerateDatasetsXml.sh` is a native ERDDAP scr
 
 While `LoopGenerateDatasetsXml.py` takes a couple of minutes to run, `CollateGenerateDatasets.xml` runs very quickly. So, if you run the first script but have to do some manual editing, you can just run `CollateGenerateDatasets.xml` when you are done, instead of having to run the loop again.
 
-```{note}
-At the moment, all paths in the scripts are hardcoded. So be careful when changing any paths in either the script or the server.
-```
+**IMPORTANT: At the moment, all paths in the scripts are hardcoded, so be careful when changing any paths in either the script or the server.**
 
 The scripts must be run from the repository root. For example:
 
 ```bash
+# Make sure you are in the repository root
+(.env) $ pwd
+/data/bio-oracle-erddap
+
 # Make sure your virtual environment is active
 (.env) $ python utils/LoopGenerateDatasetsXml.py
 
@@ -21,3 +23,5 @@ Found 93 layers.
 Processing layers with GenerateDatasetsXml.sh. Files will be created in the 'logs/datasets' directory.
   0%|                                                                                          | 0/93 [00:00<?, ?it/s]
 ```
+
+This will take a few minutes to run.
