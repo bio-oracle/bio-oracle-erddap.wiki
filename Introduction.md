@@ -1,4 +1,3 @@
-# Introduction
 This is the ERDDAP instance for the Bio-ORACLE project. This implementation is a [fork](https://github.com/bio-oracle/bio-oracle-erddap) of the [IOOS ERDDAP Gold Standard](https://github.com/ioos/erddap-gold-standard) repository. 
 
 The reasoning behind this implementation is very simple: it's a single Docker container running an instance of 
