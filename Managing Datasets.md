@@ -24,4 +24,15 @@ Processing layers with GenerateDatasetsXml.sh. Files will be created in the 'log
   0%|                                                                                          | 0/93 [00:00<?, ?it/s]
 ```
 
-This will take a few minutes to run.
+This will take a few minutes to run. XML snippets for each dataset will be created in the `logs/datasets` directory. Inside that same directory is another `logs` directory with the standard error of the `GenerateDatasetsXml.sh` script.
+
+
+Once it's finished running, simply restart the container with:
+
+```bash
+(.env) $ docker compose restart
+```
+
+## Adding individual datasets
+
+The `LoopGenerateDatasetsXml.py` script regenerates XML snippets for ALL datasets.
