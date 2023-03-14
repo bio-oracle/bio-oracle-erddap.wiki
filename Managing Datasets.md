@@ -24,8 +24,7 @@ Processing layers with GenerateDatasetsXml.sh. Files will be created in the 'log
   0%|                                                                                          | 0/93 [00:00<?, ?it/s]
 ```
 
-This will take a few minutes to run. XML snippets for each dataset will be created in the `logs/datasets` directory. Inside that same directory is another `logs` directory with the standard error of the `GenerateDatasetsXml.sh` script.
-
+This will take a few minutes to run. XML snippets for each dataset will be created in the `logs/datasets` directory. Inside that same directory is another `logs` directory with the standard error outputs of the `GenerateDatasetsXml.sh` script. **You can check these files to see what went wrong in generating the XML snippet.**
 
 Once it's finished running, simply restart the container with:
 
@@ -36,3 +35,21 @@ Once it's finished running, simply restart the container with:
 ## Adding individual datasets
 
 The `LoopGenerateDatasetsXml.py` script regenerates XML snippets for ALL datasets.
+
+If you would like to add an individual dataset, run the `GenerateDatasetsXml.sh` like so:
+
+```bash
+$ ./GenerateDatasetsXml.sh      \
+        EDDGridFromNcFiles      \
+        $DATASET_DIRECTORY      \
+        $DATASET_FILENAME       \
+        $DATASET_DIRECTORY/$DATASET_FILENAME  \
+        nothing                 \
+        nothing                 \
+        nothing                 \
+        nothing
+```
+
+Replacing `$DATASET_DIRECTORY` and `$DATASET_FILENAME` for the proper values.
+
+You can also use the `--include` and `--exclude` flags in the `LoopGenerateDatasetsXml.sh` script to arbitrarily add or remove dataset from the regex. This is only going to generate the XML snippets for the datasets you select, substantially reducing the runtime of the script.
