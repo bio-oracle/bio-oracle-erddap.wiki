@@ -17,25 +17,6 @@ $ cd /data
 $ git clone https://github.com/bio-oracle/bio-oracle-erddap && cd bio-oracle-erddap
 ```
 
-After that, let's install the Python dependencies. We can use a simple `venv` for that. If you don't have `venv`, install it with:
-
-```bash
-$ sudo apt install python3-venv
-```
-
-Next, create a virtual environment named `.env`, activate, and install the dependencies from the `requirements.txt` file:
-
-```bash
-# Create the virtual environment
-$ python3 -m venv .env
-
-# Activate it
-$ source .env/bin/activate
-
-# Install the dependencies
-$ pip install -r requirements.txt
-```
-
 After that, check if the Docker container builds correctly. Make sure your user either has sudo privileges or is in the `docker` user group. You can check this with:
 
 ```bash
