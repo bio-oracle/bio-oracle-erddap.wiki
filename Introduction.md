@@ -33,6 +33,13 @@ $ sudo usermod -aG sudo <USERNAME>
 $ sudo usermod -aG docker <USERNAME>
 ```
 
+Before running the container, read the comments inside the `setup_template.xml` and make the requested changes. Then rename the file: 
+
+```bash
+$ mv setup_template.xml setup.xml
+```
+`setup.xml` is the file with all of the settings which specify how your ERDDAP behaves.
+
 ## Deploying the Docker container
 Once the user is in the `sudo` and `docker` groups, to start the container simply run:
 
