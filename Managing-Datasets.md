@@ -50,6 +50,6 @@ $ ./GenerateDatasetsXml.sh      \
         nothing
 ```
 
-Replacing `$DATASET_DIRECTORY` and `$DATASET_FILENAME` for the proper values.
+Replacing `$DATASET_DIRECTORY` and `$DATASET_FILENAME` for the proper values. Note the layers are in `/data/layers/`, but these are mounted to `/datasets/` in the docker container. $DATASET_DIRECTORY should be then `/datasets/`.
 
 You can also use the `--include` and `--exclude` flags in the `LoopGenerateDatasetsXml.sh` script to arbitrarily add or remove dataset from the regex. This is only going to generate the XML snippets for the datasets you select, substantially reducing the runtime of the script.
