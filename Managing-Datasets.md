@@ -13,8 +13,10 @@ The scripts must be run from the repository root. For example:
 
 ```bash
 # Make sure you are in the repository root
+$ source .env/bin/activate
 (.env) $ pwd
 /data/bio-oracle-erddap
+
 
 # Make sure your virtual environment is active
 (.env) $ python utils/LoopGenerateDatasetsXml.py
