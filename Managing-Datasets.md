@@ -1,6 +1,14 @@
 One of the main motivations for this implementation is the ability to easily manage the different Bio-ORACLE datasets served by ERDDAP.
 
-For that end, there are Python scripts under the [`utils`](./utils/) directory which will do the job for us. Make sure that you have installed the Python dependencies (see [Introduction](wiki/Introduction.md) for instructions) before running them.
+For that end, there are Python scripts under the [`utils`](./utils/) directory which will do the job for us. Make sure that you have installed the Python dependencies before running them:
+
+```bash
+#only needed once, for first installation (python3)
+apt install python3.12-venv
+python3 -m venv .env
+source .env/bin/activate
+pip3 install lxml
+```
 
 The main script is `LoopGenerateDatasetsXml.py`. As the name says, this script runs a loop of the `GenerateDatasetsXml.sh` script over the files
 in the `/data/layers` directory. `GenerateDatasetsXml.sh` is a native ERDDAP script which takes in input data files and generates an XML snippet that can be added to the `datasets.xml` file to configure a dataset. After looping over the data layers, `LoopGenerateDatasetsXml.py` then uses the second script, `CollateGenerateDatasetsXml.py`, to glue all the results together as the `datasets.xml` file.
